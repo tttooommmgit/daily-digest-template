@@ -1,86 +1,123 @@
 {
   "_instructions": "Fill in each section with your specific areas of interest. The digest will scan every article for relevance to these entities and include a dedicated 'Relevance' section when matches are found. Delete any categories you don't need. Add as many entries as you like.",
 
-  "digest_name": "My Daily Digest",
-  "author_name": "Your Name",
-  "focus_description": "Brief description of your focus (e.g., 'Early-stage investor in climate tech and advanced manufacturing')",
+  "digest_name": "Daily Investor Digest",
+  "author_name": "[YOUR NAME]",
+  "focus_description": "Pre-seed and angel investor in tech, AI, crypto, and innovative consumer goods — also brokering secondaries and tracking public markets and commodities",
 
   "portfolio_companies": [
     {
-      "_note": "Copy this object for each company. 'keywords' are terms that signal relevance in an article.",
-      "name": "Company Name",
+      "_note": "Replace this with each of your actual portfolio companies. 'keywords' are the terms that get scanned in every article.",
+      "name": "Portfolio Company 1",
       "description": "One-sentence description of what they do",
       "website": "company.com",
       "contact_email": "founder@company.com",
-      "keywords": ["keyword1", "keyword2", "relevant technology", "market they serve"],
+      "keywords": ["company name", "product name", "market they serve"],
       "competitors": ["competitor1", "competitor2"],
-      "stage": "Seed / Series A / etc."
+      "stage": "Pre-seed"
     }
   ],
 
   "geographies": [
     {
-      "name": "Southeast Asia",
-      "keywords": ["Vietnam", "Indonesia", "Philippines", "Thailand", "ASEAN", "Southeast Asia"],
-      "why_relevant": "Explain why this geography matters to you"
-    },
-    {
-      "name": "US Midwest",
-      "keywords": ["Ohio", "Michigan", "Indiana", "Illinois", "Great Lakes", "Rust Belt", "reshoring"],
-      "why_relevant": "Explain why this geography matters to you"
+      "name": "United States",
+      "keywords": ["US", "United States", "Silicon Valley", "San Francisco", "Bay Area", "New York", "NYC", "Austin", "Miami", "Los Angeles", "American market"],
+      "why_relevant": "Primary investment geography"
     }
   ],
 
   "people": [
     {
-      "name": "Person Name",
-      "role": "Their role or why they matter",
-      "keywords": ["their name", "their company", "their fund"],
-      "why_relevant": "Why you track this person"
+      "_note": "Add startup founders, VCs, angels, and operators whose moves you want flagged. Remove this _note entry when you add real people.",
+      "name": "[Founder or GP Name]",
+      "role": "Founder / Investor",
+      "keywords": ["their name", "their fund or company name"],
+      "why_relevant": "Co-investor or deal source"
     }
   ],
 
   "industries_sectors": [
     {
-      "name": "Advanced Manufacturing",
-      "keywords": ["reshoring", "onshoring", "factory automation", "industrial robotics", "CNC", "additive manufacturing", "3D printing", "precision machining"],
+      "name": "Artificial Intelligence",
+      "keywords": ["AI", "machine learning", "LLM", "large language model", "foundation model", "GPT", "Claude", "Gemini", "AI startup", "AI infrastructure", "inference", "fine-tuning", "AI agent", "agentic", "AI SaaS", "AI product"],
       "why_relevant": "Core investment thesis area"
     },
     {
-      "name": "Defense Technology",
-      "keywords": ["DoD", "DARPA", "defense procurement", "dual-use", "ITAR", "national security", "Pentagon budget", "defense contractor"],
-      "why_relevant": "Portfolio exposure in defense-adjacent companies"
+      "name": "Technology / Software",
+      "keywords": ["SaaS", "B2B software", "developer tools", "API", "cloud", "startup", "seed round", "pre-seed", "angel investment", "venture capital", "YC", "Y Combinator", "Series A", "founder"],
+      "why_relevant": "Primary investment sector"
+    },
+    {
+      "name": "Crypto / Web3",
+      "keywords": ["crypto", "cryptocurrency", "bitcoin", "BTC", "ethereum", "ETH", "DeFi", "NFT", "blockchain", "Web3", "token", "on-chain", "stablecoin", "layer 2", "L2", "altcoin", "solana", "SOL", "base", "degens"],
+      "why_relevant": "Active investment and trading area"
+    },
+    {
+      "name": "Innovative Consumer Goods",
+      "keywords": ["consumer brand", "D2C", "direct to consumer", "CPG", "consumer product", "e-commerce", "viral product", "trend", "TikTok shop", "influencer brand", "health wellness", "supplement", "functional"],
+      "why_relevant": "Angel investment focus area"
+    },
+    {
+      "name": "Public Markets / Equities",
+      "keywords": ["stock", "equities", "S&P 500", "Nasdaq", "NYSE", "earnings", "IPO", "public company", "market cap", "short interest", "hedge fund", "activist investor", "index fund", "ETF"],
+      "why_relevant": "Active public market investor"
+    },
+    {
+      "name": "Commodities",
+      "keywords": ["commodity", "gold", "silver", "oil", "crude", "natural gas", "copper", "lumber", "agriculture", "futures", "hard assets", "commodity market", "inflation hedge"],
+      "why_relevant": "Portfolio allocation in hard assets"
     }
   ],
 
   "themes": [
     {
-      "name": "Deglobalization",
-      "keywords": ["supply chain", "decoupling", "friend-shoring", "tariff", "trade war", "domestic production", "made in USA"],
-      "why_relevant": "Macro thesis underlying multiple investments"
+      "name": "AI Applications & Monetization",
+      "keywords": ["AI product", "AI revenue", "AI monetization", "AI SaaS", "AI automation", "AI wrapper", "AI business model"],
+      "why_relevant": "Tracking where AI value accrues at the application layer — relevant to both investments and deal thesis"
     },
     {
-      "name": "AI Infrastructure",
-      "keywords": ["GPU", "data center", "inference", "training compute", "NVIDIA", "AI hardware", "cloud infrastructure"],
-      "why_relevant": "Crosscutting theme affecting multiple portfolio companies"
+      "name": "Crypto Market Structure",
+      "keywords": ["crypto regulation", "SEC crypto", "bitcoin ETF", "institutional crypto", "crypto custody", "exchange hack", "Coinbase", "Binance", "stablecoin regulation", "crypto market structure"],
+      "why_relevant": "Structural shifts in how crypto is bought, held, and regulated affect every crypto investment"
+    },
+    {
+      "name": "Online Monetization & Creator Economy",
+      "keywords": ["online income", "creator economy", "make money online", "passive income", "side hustle", "content monetization", "newsletter", "Substack", "community", "info product", "cohort", "paid community"],
+      "why_relevant": "Tracking emerging methods and platforms for online earning — both as investment opportunities and market signals"
+    },
+    {
+      "name": "Secondary Markets",
+      "keywords": ["secondary", "secondaries", "liquidity", "tender offer", "late-stage", "pre-IPO", "secondary transaction", "private equity secondary", "Forge", "Carta", "private market liquidity"],
+      "why_relevant": "Active broker in secondary transactions — need to track deal flow, platform news, and liquidity events"
+    },
+    {
+      "name": "Early Stage Deal Flow",
+      "keywords": ["pre-seed", "angel round", "seed round", "SAFE", "convertible note", "lead investor", "angel syndicate", "AngelList", "new fund", "emerging manager", "rolling fund", "deal flow"],
+      "why_relevant": "Primary investment activity — tracking where capital is flowing at the earliest stages"
     }
   ],
 
   "priority_sources": [
+    "coindesk.com",
+    "theblock.co",
+    "techcrunch.com",
     "bloomberg.com",
-    "ft.com",
     "wsj.com",
-    "semafor.com"
+    "ft.com",
+    "axios.com",
+    "a16z.com",
+    "pitchbook.com",
+    "crunchbase.com"
   ],
 
   "priority_authors": [
-    "Author Name 1",
-    "Author Name 2"
+    "_note: Add names of specific writers, VCs, or analysts whose content you always want surfaced"
   ],
 
   "excluded_topics": [
-    "_note: Topics to explicitly de-prioritize or skip",
-    "celebrity news",
-    "sports"
+    "celebrity gossip",
+    "sports scores",
+    "entertainment news",
+    "political opinion without market implications"
   ]
 }
